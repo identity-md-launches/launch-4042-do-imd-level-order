@@ -2,5 +2,6 @@
   { "id": "saltmarsh-bay", "name": "Saltmarsh Bay", "note": "A sunny coast town with light traffic." },
   { "id": "red-mesa", "name": "Red Mesa", "note": "Desert roads at sunset, with long bends." },
   { "id": "frostpine-pass", "name": "Frostpine Pass", "note": "Falling snow and steep mountain roads." },
-  { "id": "harbour-lights", "name": "Harbour Lights", "note": "Night in the big city, with busy streets." }
+  { "id": "harbour-lights", "name": "Harbour Lights", "note": "Night in the big city, with busy streets." },
+  { "id": "sandbox-1349", "name": "Sandbox", "note": "A quiet driving playground with six easy deliveries." }
 ]

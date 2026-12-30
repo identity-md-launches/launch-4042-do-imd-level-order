@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "id": "sandbox-1349",
+  "name": "Sandbox",
+  "note": "A quiet driving playground with six easy deliveries.",
+  "seed": 1349,
+  "size": 1600,
+  "sky": "day",
+  "ground": "meadow",
+  "hills": 0,
+  "trees": 0,
+  "paint": "#e5ad32",
+  "roads": [
+    { "loop": true, "width": 14, "points": [[-500, 0], [-360, -340], [0, -440], [360, -340], [500, 0], [360, 340], [0, 440], [-360, 340]] },
+    { "loop": true, "width": 14, "points": [[-180, 0], [-128, -128], [0, -180], [128, -128], [180, 0], [128, 128], [0, 180], [-128, 128]] },
+    { "loop": false, "width": 14, "points": [[-500, 0], [-180, 0], [0, 0], [180, 0], [500, 0]] },
+    { "loop": false, "width": 14, "points": [[0, -440], [0, -180], [0, 0], [0, 180], [0, 440]] }
+  ],
+  "towns": [],
+  "places": [
+    { "id": "west-pad", "name": "West Play Pad", "x": -470, "z": 24, "landmark": "none" },
+    { "id": "east-pad", "name": "East Play Pad", "x": 470, "z": -24, "landmark": "none" },
+    { "id": "north-loop", "name": "North Loop", "x": 24, "z": -410, "landmark": "none" },
+    { "id": "south-loop", "name": "South Loop", "x": -24, "z": 410, "landmark": "none" }
+  ],
+  "start": { "road": 2, "at": 0.01 },
+  "deliveries": [
+    { "item": "Soft balls", "from": "west-pad", "to": "east-pad" },
+    { "item": "Chalk sticks", "from": "east-pad", "to": "north-loop" },
+    { "item": "Picnic mats", "from": "north-loop", "to": "south-loop" },
+    { "item": "Paper kites", "from": "south-loop", "to": "west-pad" },
+    { "item": "Bean bags", "from": "west-pad", "to": "north-loop" },
+    { "item": "Ribbon spools", "from": "north-loop", "to": "east-pad" }
+  ],
+  "pace": { "first": 25, "last": 25 },
+  "traffic": { "first": 0, "last": 0 },
+  "coins": [
+    { "road": 0, "at": 0.08, "lane": "right", "count": 6 },
+    { "road": 0, "at": 0.32, "lane": "right", "count": 6 },
+    { "road": 0, "at": 0.58, "lane": "right", "count": 6 },
+    { "road": 0, "at": 0.82, "lane": "right", "count": 6 },
+    { "road": 1, "at": 0.14, "lane": "middle", "count": 6 },
+    { "road": 1, "at": 0.64, "lane": "middle", "count": 6 },
+    { "road": 2, "at": 0.32, "lane": "right", "count": 6 },
+    { "road": 3, "at": 0.61, "lane": "right", "count": 6 },
+    { "x": -80, "z": -80, "radius": 20, "count": 6 },
+    { "x": 80, "z": 80, "radius": 20, "count": 6 }
+  ]
+}
